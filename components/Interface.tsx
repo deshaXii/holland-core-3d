@@ -427,7 +427,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
           <div className="bg-blue-600 text-white p-1 rounded-md">
             <Box className="w-5 h-5" />
           </div>
-          DreamSpace
+          HollandCore
         </h1>
         <p className="text-[10px] uppercase tracking-widest font-bold text-gray-400 mt-2 pl-9">
           Premium Finishes

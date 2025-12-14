@@ -18,7 +18,7 @@ import {
 } from "./types";
 import { TEXTURES } from "./constants";
 
-const STORAGE_KEY = "dreamspace_design_v1";
+const STORAGE_KEY = "HollandCore_design_v1";
 
 const App: React.FC = () => {
   // Room Configuration
@@ -176,7 +176,7 @@ const App: React.FC = () => {
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = url;
-    link.download = `dreamspace-design-${Date.now()}.json`;
+    link.download = `HollandCore-design-${Date.now()}.json`;
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
